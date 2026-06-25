@@ -12,12 +12,12 @@
     --bg: #0f1419;
     --panel: #1a2129;
     --grid: #222b35;
-    --snake: #4ade80;
-    --snake-head: #86efac;
+    --snake: #f472b6;
+    --snake-head: #f9a8d4;
     --food: #f87171;
     --text: #e2e8f0;
     --muted: #7c8a9a;
-    --accent: #4ade80;
+    --accent: #f472b6;
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -118,7 +118,7 @@
     font-family: inherit;
     font-weight: 600;
     font-size: 0.95rem;
-    color: #08130c;
+    color: #2a0a1a;
     background: var(--accent);
     border: none;
     border-radius: 10px;
@@ -127,7 +127,7 @@
     transition: transform 0.12s ease, box-shadow 0.2s ease, background 0.2s ease;
     box-shadow: 0 8px 20px -8px var(--accent);
   }
-  button:hover { transform: translateY(-2px); background: #5eea90; }
+  button:hover { transform: translateY(-2px); background: #f78fc6; }
   button:active { transform: translateY(0); }
   button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 
@@ -283,7 +283,7 @@
 
     // snake
     snake.forEach((s, i) => {
-      ctx.fillStyle = i === 0 ? '#86efac' : '#4ade80';
+      ctx.fillStyle = i === 0 ? '#f9a8d4' : '#f472b6';
       const pad = i === 0 ? 1.5 : 2.5;
       roundRect(s.x * SIZE + pad, s.y * SIZE + pad, SIZE - pad * 2, SIZE - pad * 2, 5);
     });
